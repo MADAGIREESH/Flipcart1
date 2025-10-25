@@ -1,0 +1,177 @@
+/* src/usercss/usersignup.css */
+:root {
+  --user-signup-bg-start: #0d3d3d;
+  --user-signup-bg-end: #1a5e5e;
+  --user-signup-card-bg: rgba(255, 255, 255, 0.12);
+  --user-signup-accent: #2cb67d;
+  --user-signup-accent-2: #3dd68c;
+  --text-light: #f0f4f8;
+  --text-dark: #1a1a1a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.user-signup-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(
+    135deg,
+    var(--user-signup-bg-start),
+    var(--user-signup-bg-end)
+  );
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+.user-signup-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 3rem 2.5rem;
+  background: var(--user-signup-card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 24px;
+  backdrop-filter: blur(25px) saturate(180%);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.user-signup-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+.user-signup-card h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.12);
+}
+
+.user-signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  width: 100%;
+}
+
+.user-signup-form label {
+  display: block;
+  color: var(--text-light);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  text-align: left;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.user-signup-form input {
+  width: 100%;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+  color: var(--text-dark);
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.user-signup-form input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+  font-weight: 400;
+}
+
+.user-signup-form input:focus {
+  border-color: var(--user-signup-accent);
+  box-shadow: 0 0 0 3px rgba(44, 182, 125, 0.25);
+  outline: none;
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-2px);
+}
+
+.user-signup-btn {
+  margin-top: 1.8rem;
+  padding: 1rem;
+  background: linear-gradient(
+    135deg,
+    var(--user-signup-accent),
+    var(--user-signup-accent-2)
+  );
+  color: var(--text-light);
+  font-weight: 600;
+  font-size: 1.05rem;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(44, 182, 125, 0.4);
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.user-signup-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(44, 182, 125, 0.5);
+}
+
+.user-signup-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.user-signup-message {
+  padding: 1rem;
+  border-radius: 10px;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.user-signup-message.success {
+  color: #4caf50;
+  background: rgba(76, 175, 80, 0.15);
+  border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.user-signup-message.error {
+  color: #f44336;
+  background: rgba(244, 67, 54, 0.15);
+  border: 1px solid rgba(244, 67, 54, 0.3);
+}
+
+.user-signup-footer {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: #b8bfc8;
+}
+
+.user-signup-footer a {
+  color: #f5a623;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.user-signup-footer a:hover {
+  text-shadow: 0 0 6px rgba(245, 166, 35, 0.5);
+}
+
+@media (max-width: 480px) {
+  .user-signup-wrapper {
+    padding: 2rem 1rem;
+  }
+  .user-signup-card {
+    width: 92%;
+    padding: 2rem 1.5rem;
+  }
+  .user-signup-card h2 {
+    font-size: 2rem;
+  }
+}

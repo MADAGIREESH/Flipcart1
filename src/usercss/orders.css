@@ -1,0 +1,150 @@
+.orders-page {
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+.orders-container {
+  max-width: 1200px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+.orders-container h1 {
+  font-size: 28px;
+  color: var(--color-text);
+  margin-bottom: 32px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.order-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.order-header h3 {
+  font-size: 18px;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.order-date {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.status {
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.status.order {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.status.placed {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.status.delivered {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.order-item {
+  display: flex;
+  gap: 16px;
+}
+
+.order-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.item-info h4 {
+  font-size: 16px;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.item-info p {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.item-price {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.order-details p {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.order-total {
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.empty-orders {
+  text-align: center;
+  padding: 64px 20px;
+  background: var(--color-surface);
+  border-radius: 8px;
+}
+
+.empty-orders p {
+  font-size: 20px;
+  color: var(--color-text-secondary);
+  margin-bottom: 24px;
+}
+
+.empty-orders button {
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 2px;
+  font-size: 16px;
+  cursor: pointer;
+}

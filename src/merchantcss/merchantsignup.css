@@ -1,0 +1,202 @@
+/* src/merchantcss/merchantsignup.css */
+:root {
+  --merchant-bg-start: #2b1c1c;
+  --merchant-bg-end: #453232;
+  --merchant-card-bg: rgba(255, 255, 255, 0.12);
+  --merchant-accent: #ff7e5f;
+  --merchant-accent-2: #feb47b;
+  --text-light: #f0f4f8;
+  --text-dark: #1a1a1a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.merchant-signup-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4rem 2rem;
+  background: linear-gradient(
+    135deg,
+    var(--merchant-bg-start),
+    var(--merchant-bg-end)
+  );
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+.merchant-signup-card {
+  width: 100%;
+  max-width: 1000px;
+  padding: 3rem 3.5rem;
+  background: var(--merchant-card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 28px;
+  backdrop-filter: blur(30px) saturate(180%);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.merchant-signup-card h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.12);
+}
+
+.merchant-signup-card .subtitle {
+  color: #b8bfc8;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  font-weight: 400;
+}
+
+.merchant-signup-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.8rem 2.2rem;
+  width: 100%;
+}
+
+.merchant-form-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.merchant-form-group label {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  text-align: left;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.merchant-form-group input {
+  width: 100%;
+  padding: 1.15rem 1.1rem;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+  color: var(--text-dark);
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.merchant-form-group input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+  font-weight: 400;
+}
+
+.merchant-form-group input:focus {
+  border-color: var(--merchant-accent);
+  box-shadow: 0 0 0 3px rgba(255, 126, 95, 0.25);
+  outline: none;
+  background: rgba(255, 255, 255, 1);
+}
+
+.merchant-btn-submit {
+  grid-column: 1 / -1;
+  padding: 1.3rem 2rem;
+  background: linear-gradient(
+    135deg,
+    var(--merchant-accent),
+    var(--merchant-accent-2)
+  );
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(255, 126, 95, 0.4);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 0.5rem;
+}
+
+.merchant-btn-submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(255, 126, 95, 0.5);
+}
+
+.merchant-btn-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.merchant-message {
+  grid-column: 1 / -1;
+  padding: 1rem;
+  border-radius: 10px;
+  font-weight: 500;
+  margin-top: 0.3rem;
+}
+
+.merchant-message.success {
+  color: #4caf50;
+  background: rgba(76, 175, 80, 0.15);
+  border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.merchant-message.error {
+  color: #f44336;
+  background: rgba(244, 67, 54, 0.15);
+  border: 1px solid rgba(244, 67, 54, 0.3);
+}
+
+.merchant-login-link {
+  grid-column: 1 / -1;
+  font-size: 0.98rem;
+  color: #b8bfc8;
+  margin-top: 0.8rem;
+}
+
+.merchant-login-link a {
+  color: #7bffb7;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.merchant-login-link a:hover {
+  text-shadow: 0 0 6px rgba(123, 255, 183, 0.5);
+}
+
+@media (max-width: 900px) {
+  .merchant-signup-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .merchant-signup-wrapper {
+    padding: 3rem 1.5rem;
+  }
+  .merchant-signup-card {
+    padding: 2.5rem 2rem;
+  }
+  .merchant-signup-card h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .merchant-signup-wrapper {
+    padding: 2rem 1rem;
+  }
+  .merchant-signup-card {
+    padding: 2rem 1.5rem;
+    border-radius: 20px;
+  }
+}
